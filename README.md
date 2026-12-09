@@ -5,7 +5,7 @@
 - An open source project I like: VS Code, because I use it every day and anyone can read how it works.
 - Thank you
 
-## Contribution from Bipin Nepal (24950008)
+## Contribution from @Bipinnep12
 
 This contribution is part of our Open Source Software Chapter 6 assignment.
 

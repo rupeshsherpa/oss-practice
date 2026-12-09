@@ -1,0 +1,12 @@
+Assignment correction checks ? December 10, 2026
+Executed by Codex in the dedicated local checkout using Python 3.12.
+
+Installation: python -m pip install -r requirements.txt ? exit 0.
+Verified direct package versions: tabulate 0.10.0; rich 15.0.0; pandas 3.0.5; openpyxl 3.1.5.
+python -m pip check ? exit 0; No broken requirements found.
+python tools/hello_tabulate.py --name Rupesh ? exit 0; verified greeting, headings and all three study-dashboard rows.
+python tools/table_tool.py data/servers.csv ? exit 0; verified table title, four selected servers and Saved result.xlsx.
+openpyxl read-back ? verified the exact header and all five values in each of the four exported records: web-02, file-01, backup-01, log-01.
+Git exclusions ? generated result.xlsx and the virtual environment are ignored and are not tracked.
+
+These are current checks for the late corrections. They do not replace or backdate the original assignment evidence.
